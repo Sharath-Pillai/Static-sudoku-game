@@ -33,5 +33,8 @@ function setGame(){
     for(let i=1;i<=9;i++){
         let number=document.createElement("div")
         number.id=i
+        number.innerText=i
+        number.classList.add("number")
+        document.getElementById("digits").appendChild(number)
     }
 }
