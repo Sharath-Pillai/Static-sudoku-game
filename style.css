@@ -19,6 +19,7 @@ hr{
     height: 50px;
     background-color: yellow;
     margin: 0 auto;
+    display: flex;
 }
 .tile{
     width: 48px;
@@ -32,7 +33,7 @@ hr{
 
 }
 
-.numbers{
+.number{
      width: 48px;
     height: 48px;
     border: 1px solid black;
@@ -41,4 +42,5 @@ hr{
     display: flex;
     align-items: center;
     justify-content: center;
+    margin: 2px;
 }
