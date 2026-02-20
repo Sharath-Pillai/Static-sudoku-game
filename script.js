@@ -37,4 +37,13 @@ function setGame(){
         number.classList.add("number")
         document.getElementById("digits").appendChild(number)
     }
+    //board 9x9
+    for(let r=0;r<9;r++){
+        for(let c=0;c<9;c++){
+            let tile= document.createElement("div")
+            tile.id=r.toString()+"-"+c.toString()
+            tile.classList.add("tile")
+            document.getElementById("board").appendChild(tile)
+        }
+    }
 }
