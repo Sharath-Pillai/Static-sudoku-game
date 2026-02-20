@@ -5,7 +5,7 @@ body{
 hr{
     width: 500px
 }
-#error{
+#errors{
     color: coral;
 }
 #board{
@@ -50,4 +50,11 @@ hr{
     align-items: center;
     justify-content: center;
     margin: 2px;
+    cursor: pointer;
+}
+.number:hover{
+    background-color: lightgray;
+}
+.number-selected{
+    background-color: lightblue;
 }
