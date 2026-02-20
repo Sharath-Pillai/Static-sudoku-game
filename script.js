@@ -1,5 +1,4 @@
 let numSelected = null;
-const tileSelected = null;
 
 let error = 0;
 const board = [
@@ -70,14 +69,14 @@ function selectNumber() {
 
 function selectTile() {
   if (numSelected) {
-    let coords=this.id.split("-");//["0","0"]
-    let r=parseInt(coords[0])
-    let c=parseInt(coords[1])
-    if(solution[r][c]!=numSelected.id){
-        error+=1;
-        document.getElementById("errors").innerText=error;
-    }else{
-        this.innerText=numSelected.id;
+    let coords = this.id.split("-"); //["0","0"]
+    let r = parseInt(coords[0]);
+    let c = parseInt(coords[1]);
+    if (solution[r][c] != numSelected.id) {
+      error += 1;
+      document.getElementById("errors").innerText = error;
+    } else {
+      this.innerText = numSelected.id;
     }
   }
 }
